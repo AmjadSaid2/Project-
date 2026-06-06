@@ -1,0 +1,179 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background: rgba(144,144,144,0.4);
+}
+
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:8px 50px;
+    background:rgba(255,255,255,0.7);
+    backdrop-filter:blur(10px);
+}
+
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:70px;
+    height:70px;
+}
+
+.logo span{
+    font-size:18px;
+    font-weight:bold;
+    color:#5a4a3f;
+}
+
+
+.nav-links a{
+    text-decoration:none;
+    background:#5a4a3f;
+    color:#fff;
+    padding:7px 14px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    transform:scale(1.05);
+    background:#3e342d;
+}
+
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    padding:80px 50px;
+}
+
+.text{
+    max-width:450px;
+    animation:fadeUp 1s ease;
+}
+
+.text h1{
+    font-size:38px;
+    margin-bottom:15px;
+    color:#3e342d;
+}
+
+.text p{
+    color:#3f3e3e;
+    margin-bottom:25px;
+    line-height:1.6;
+}
+
+
+.buttons{
+    display:flex;
+    gap:15px;
+}
+
+.btn{
+    padding:10px 18px;
+    border-radius:25px;
+    text-decoration:none;
+    font-size:14px;
+    transition:0.3s;
+    position:relative;
+    overflow:hidden;
+}
+
+.btn.dark{
+    background:#5a4a3f;
+    color:#fff;
+}
+
+.btn.dark:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn.light{
+    background:#cccac7;
+    color:#333;
+}
+
+.btn.light:hover{
+    transform:translateY(-3px);
+    background:#d6cfc4;
+}
+
+.image-box img{
+    width:400px;
+    transition:0.3s;
+}
+
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:20px;
+}
+
+.stat{
+    background:#fff;
+    padding:25px;
+    border-radius:15px;
+    width:180px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.4s;
+    animation:fadeUp 1.2s ease;
+}
+
+.stat:hover{
+    transform:translateY(-10px) scale(1.05);
+}
+
+.stat h3{
+    color:#5a4a3f;
+    margin-bottom:5px;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeDown{
+    from{
+        opacity:0;
+        transform:translateY(-20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
